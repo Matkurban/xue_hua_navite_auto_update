@@ -2,7 +2,7 @@ import CryptoKit
 import Foundation
 
 /// Computes streaming SHA-256 checksums for local installer files on macOS.
-final class MacOSChecksumVerifier {
+enum MacOSChecksumVerifier {
     /// Computes the SHA-256 digest of `filePath` in 64 KB chunks using `CryptoKit`.
     static func verifySha256(filePath: String, expectedHex: String) -> Bool {
         let cleanExpected = expectedHex.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()

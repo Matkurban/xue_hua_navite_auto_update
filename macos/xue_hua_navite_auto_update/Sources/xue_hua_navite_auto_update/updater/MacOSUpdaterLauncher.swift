@@ -4,7 +4,7 @@ import FlutterMacOS
 import Foundation
 
 /// Prepares and spawns the detached out-of-process macOS updater helper.
-final class MacOSUpdaterLauncher {
+enum MacOSUpdaterLauncher {
     static func launch(
         args: [String: Any],
         packagePath: String,

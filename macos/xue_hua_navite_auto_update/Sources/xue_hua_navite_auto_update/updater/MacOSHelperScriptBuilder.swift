@@ -1,7 +1,7 @@
 import Foundation
 
 /// Generates the standalone out-of-process Swift/AppKit updater helper source.
-final class MacOSHelperScriptBuilder {
+enum MacOSHelperScriptBuilder {
     /// Returns the complete standalone Swift/AppKit script that runs out-of-process
     /// via `/usr/bin/swift`, renders a modern floating progress panel centered on screen,
     /// mounts `.dmg` / installs `.pkg`, verifies `codesign`, handles `.app.bak` backup

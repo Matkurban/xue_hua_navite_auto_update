@@ -3,7 +3,7 @@ import Foundation
 
 /// Inspects the current macOS `.app` bundle location, sandbox state, and
 /// parent directory write permissions.
-final class MacOSEnvironmentChecker {
+enum MacOSEnvironmentChecker {
     static func checkEnvironment() -> [String: Any] {
         let bundleURL = Bundle.main.bundleURL.standardizedFileURL
         let bundlePath = bundleURL.path
