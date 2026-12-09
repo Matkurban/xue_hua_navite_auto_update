@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README_ZH.md)
 
-[![Pub Version](https://img.shields.io/badge/pub-v1.0.1-blue)](https://github.com/Matkurban/xue_hua_navite_auto_update)
+[![Pub Version](https://img.shields.io/badge/pub-v1.1.0-blue)](https://github.com/Matkurban/xue_hua_navite_auto_update)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blueviolet)](https://github.com/Matkurban/xue_hua_navite_auto_update)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
 
@@ -91,7 +91,7 @@ Designed to deliver the same seamless update experience as **VS Code, Sparkle, a
 
 ```yaml
 dependencies:
-  xue_hua_navite_auto_update: ^1.0.1
+  xue_hua_navite_auto_update: ^1.1.0
 ```
 
 Or depend directly on the GitHub repository:

@@ -21,6 +21,16 @@ list(APPEND PLUGIN_SOURCES
   "xue_hua_navite_auto_update_plugin.cpp"
   "xue_hua_navite_auto_update_plugin.h"
   "xue_hua_navite_auto_update_plugin_private.h"
+  "utils/windows_string_utils.h"
+  "utils/windows_string_utils.cpp"
+  "environment/windows_environment_checker.h"
+  "environment/windows_environment_checker.cpp"
+  "checksum/windows_checksum_verifier.h"
+  "checksum/windows_checksum_verifier.cpp"
+  "updater/windows_guard_script_builder.h"
+  "updater/windows_guard_script_builder.cpp"
+  "updater/windows_detached_launcher.h"
+  "updater/windows_detached_launcher.cpp"
 )
 
 # Define the plugin library target. Its name must not be changed (see comment

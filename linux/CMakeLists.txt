@@ -14,6 +14,10 @@ set(PLUGIN_NAME "xue_hua_navite_auto_update_plugin")
 # Any new source files that you add to the plugin should be added here.
 list(APPEND PLUGIN_SOURCES
   "xue_hua_navite_auto_update_plugin.cc"
+  "utils/linux_shell_utils.cc"
+  "environment/linux_environment_checker.cc"
+  "checksum/linux_checksum_verifier.cc"
+  "updater/linux_updater_launcher.cc"
 )
 
 # Define the plugin library target. Its name must not be changed (see comment

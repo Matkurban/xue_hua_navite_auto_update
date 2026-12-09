@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xue_hua_navite_auto_update_example/main.dart';
 
@@ -25,10 +25,7 @@ void main() {
       find.textContaining('Package Selection & Streaming SHA-256'),
       findsOneWidget,
     );
-    expect(
-      find.text('选择更新包 / Pick update package'),
-      findsOneWidget,
-    );
+    expect(find.text('选择更新包 / Pick update package'), findsOneWidget);
     expect(
       find.textContaining('Out-of-Process Progress UI & Relaunch'),
       findsOneWidget,

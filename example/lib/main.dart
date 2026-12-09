@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:xue_hua_file_operations/xue_hua_file_operations.dart';
 import 'package:xue_hua_navite_auto_update/xue_hua_navite_auto_update.dart';
@@ -403,7 +403,6 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
     }
   }
 
-
   /// Headless e2e: launch with
   /// `--e2e-package=/path/to/update.(dmg|pkg|exe|AppImage|deb|rpm) --e2e-sha=<hex>`
   /// Writes JSON result to the platform temp dir as `xue_hua_auto_update_e2e.json`.
@@ -421,11 +420,11 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
       return;
     }
 
-    final resultPath = '${Directory.systemTemp.path}/xue_hua_auto_update_e2e.json';
+    final resultPath =
+        '${Directory.systemTemp.path}/xue_hua_auto_update_e2e.json';
     Future<void> writeResult(Map<String, Object?> map) async {
-      await File(resultPath).writeAsString(
-        const JsonEncoder.withIndent('  ').convert(map),
-      );
+      await File(resultPath)
+          .writeAsString(const JsonEncoder.withIndent('  ').convert(map));
       _appendLog('E2E result written to $resultPath');
     }
 
@@ -598,9 +597,7 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
             if (_loadingEnv && env == null)
               const Center(child: CircularProgressIndicator())
             else if (env == null)
-              const Text(
-                'Environment info is not available yet. Use Re-check.',
-              )
+              const Text('Environment info is not available yet. Use Re-check.')
             else ...<Widget>[
               Wrap(
                 spacing: 8,
@@ -683,7 +680,9 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
               width: double.infinity,
               height: 46,
               child: FilledButton.tonalIcon(
-                onPressed: _pickingPackage ? null : _pickUpdatePackageAndInstall,
+                onPressed: _pickingPackage
+                    ? null
+                    : _pickUpdatePackageAndInstall,
                 icon: const Icon(Icons.folder_open),
                 label: const Text(
                   '选择更新包 / Pick update package',

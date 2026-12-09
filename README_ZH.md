@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[![Pub Version](https://img.shields.io/badge/pub-v1.0.1-blue)](https://github.com/Matkurban/xue_hua_navite_auto_update)
+[![Pub Version](https://img.shields.io/badge/pub-v1.1.0-blue)](https://github.com/Matkurban/xue_hua_navite_auto_update)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blueviolet)](https://github.com/Matkurban/xue_hua_navite_auto_update)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
 
@@ -91,7 +91,7 @@
 
 ```yaml
 dependencies:
-  xue_hua_navite_auto_update: ^1.0.1
+  xue_hua_navite_auto_update: ^1.1.0
 ```
 
 或者通过 Git 仓库依赖：

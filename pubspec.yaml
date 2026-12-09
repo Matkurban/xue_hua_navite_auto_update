@@ -1,6 +1,6 @@
 name: xue_hua_navite_auto_update
 description: "Flutter desktop auto-update plugin for macOS, Windows, and Linux with native progress UI, elevation, and rollback."
-version: 1.0.1
+version: 1.1.0
 homepage: https://github.com/Matkurban/xue_hua_navite_auto_update
 repository: https://github.com/Matkurban/xue_hua_navite_auto_update
 issue_tracker: https://github.com/Matkurban/xue_hua_navite_auto_update/issues
