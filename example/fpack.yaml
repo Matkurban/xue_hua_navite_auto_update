@@ -31,7 +31,7 @@ output:
   name: "{app}-{version}{+build}-{platform}{-arch}{-variant}"
   checksums: true
   checksum_algorithm: sha256
-  overwrite: false
+  overwrite: true
 
 macos:
   # Local / CI auto-update tests usually skip Developer ID + notarization.
