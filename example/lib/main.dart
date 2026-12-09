@@ -540,25 +540,27 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
           const SizedBox(width: 8),
         ],
       ),
-      body: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: <Widget>[
-          Expanded(
-            flex: 3,
-            child: ListView(
-              padding: const EdgeInsets.all(20),
-              children: <Widget>[
-                _buildEnvironmentCard(env),
-                const SizedBox(height: 16),
-                _buildPackageVerificationCard(),
-                const SizedBox(height: 16),
-                _buildProgressUiConfigCard(),
-              ],
+      body: SelectionArea(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Expanded(
+              flex: 3,
+              child: ListView(
+                padding: const EdgeInsets.all(20),
+                children: <Widget>[
+                  _buildEnvironmentCard(env),
+                  const SizedBox(height: 16),
+                  _buildPackageVerificationCard(),
+                  const SizedBox(height: 16),
+                  _buildProgressUiConfigCard(),
+                ],
+              ),
             ),
-          ),
-          const VerticalDivider(width: 1),
-          Expanded(flex: 2, child: _buildLogsPanel()),
-        ],
+            const VerticalDivider(width: 1),
+            Expanded(flex: 2, child: _buildLogsPanel()),
+          ],
+        ),
       ),
     );
   }
@@ -701,7 +703,7 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
             ),
             if (_pickedPackageName != null) ...<Widget>[
               const SizedBox(height: 8),
-              SelectableText(
+              Text(
                 'Chosen package: $_pickedPackageName',
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
@@ -749,7 +751,7 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
                     ),
                   const SizedBox(width: 6),
                   Expanded(
-                    child: SelectableText(
+                    child: Text(
                       'Actual File SHA-256: ${_computedSha256 ?? "-"} '
                       '(${_checksumMatched == null ? "Not compared" : (_checksumMatched! ? "MATCHED" : "MISMATCH")})',
                       style: const TextStyle(
@@ -982,7 +984,7 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
           ),
         ),
         Expanded(
-          child: SelectableText(
+          child: Text(
             value,
             style: const TextStyle(fontFamily: 'monospace', fontSize: 12.5),
           ),
@@ -1024,7 +1026,7 @@ class _AutoUpdateWorkbenchPageState extends State<AutoUpdateWorkbenchPage> {
                   itemCount: _logs.length,
                   separatorBuilder: (_, _) => const SizedBox(height: 6),
                   itemBuilder: (context, index) {
-                    return SelectableText(
+                    return Text(
                       _logs[index],
                       style: const TextStyle(
                         fontFamily: 'monospace',
